@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anthony, independent web designer. Explore selected website and digital design projects.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Anthony | Independent Web Designer">
+  <meta property="og:description" content="Direction, design, and fast websites.">
+  <meta property="og:type" content="website">
+  <title>Anthony | Independent Web Designer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/geist-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="main.js" defer></script>
+  <script src="scroll-inertia.js" defer></script>
+  <script src="prism-scroll.js?v=2" defer></script>
+  <script src="scroll-fade.js?v=2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <header class="masthead" id="inicio" lang="en">
+    <div class="header-inner">
+      <a class="header-title" href="#inicio" data-reveal>WebDesigner</a>
+      <nav class="top-nav" aria-label="Main navigation" data-reveal>
+        <a href="#inicio" aria-current="page">Home</a>
+        <a href="#estudio">About</a>
+        <a href="#contato">Contact</a>
+      </nav>
+      <a class="header-contact" href="https://wa.me/5569981080063" target="_blank" rel="noopener noreferrer" data-reveal>Let's Talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" lang="en" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <h1 class="hero-wordmark" id="hero-title" aria-label="anthony" data-reveal>
+          <span class="wordmark-mask" aria-hidden="true">
+            <span class="wordmark-letters">
+              <span style="--letter-order: 0">a</span>
+              <span style="--letter-order: 1">n</span>
+              <span style="--letter-order: 2">t</span>
+              <span style="--letter-order: 3">h</span>
+              <span style="--letter-order: 4">o</span>
+              <span style="--letter-order: 5">n</span>
+              <span style="--letter-order: 6">y</span>
+            </span>
+          </span>
+        </h1>
+        <div class="hero-notes" data-reveal>
+          <div class="hero-summary">
+            <p>Independent web designer</p>
+            <p>I design and build fast websites with a point of view.</p>
+          </div>
+          <a class="hero-next" href="#projetos">View my work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="positioning" id="approach" lang="en" aria-labelledby="positioning-title">
+      <div class="positioning-inner">
+        <div data-reveal>
+          <p class="positioning-kicker">The Future, For Yesterday</p>
+          <h2 class="positioning-statement" id="positioning-title">I build websites that feel like you.</h2>
+        </div>
+        <div class="positioning-copy" data-reveal>
+          <p>I bring the words, visuals, and interactions together so the whole site feels like it belongs to one brand.</p>
+          <a class="text-link" href="#servicos">Explore my services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="prism-fold" id="prism" lang="en" aria-labelledby="prism-title">
+      <div class="prism-stage" data-reveal>
+        <video class="prism-video" width="1920" height="1080" muted playsinline preload="none" aria-hidden="true"></video>
+        <h2 class="prism-title" id="prism-title">Why just walk when your company can run?</h2>
+        <div class="prism-controls">
+          <div class="prism-progress" aria-hidden="true"><span></span></div>
+          <a class="prism-skip" href="#projetos">Skip to work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="practice" id="how-i-work" aria-labelledby="practice-title">
+      <div class="editorial-inner">
+        <h2 class="editorial-title" id="practice-title" data-reveal>How I work</h2>
+        <div class="practice-row" data-reveal>
+          <h3>I give each project my full attention.</h3>
+          <p>I work with you directly, from the first conversation to launch. I start by finding what makes your business worth choosing. That guides what I write, what I design, and what I build.</p>
+        </div>
+        <div class="practice-row" data-reveal>
+          <h3>I design for the first impression and the next click.</h3>
+          <p>I want people to remember how your site felt and know where to go next. I build pages that load quickly, sound like you, and make it easy to explore your work or get in touch.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-invitation" id="about-me" aria-labelledby="about-link">
+      <div class="editorial-inner about-invitation-inner">
+        <h2 class="editorial-title" data-reveal>
+          <a id="about-link" href="#estudio" aria-label="A Little About Me">
+            <span class="about-label-mask" aria-hidden="true">
+              <span class="about-label-rest">A Little About Me</span>
+              <span class="about-label-active">About Me</span>
+            </span>
+          </a>
+        </h2>
+      </div>
+    </section>
+
+    <section class="work-section" id="projetos" aria-labelledby="work-title">
+      <div class="shell">
+        <div class="section-top" data-reveal>
+          <h2 id="work-title">Selected work.</h2>
+        </div>
+        <div class="projects" id="project-list"></div>
+        <noscript><p>Enable JavaScript to view the projects.</p></noscript>
+      </div>
+    </section>
+
+    <section class="studio shell" id="estudio" aria-labelledby="studio-title">
+      <p class="eyebrow" data-reveal>About me</p>
+      <div>
+        <h2 id="studio-title" data-reveal>I’m Anthony, an independent web designer.</h2>
+        <p data-reveal>I run Traço Alto Creative Studio from Brazil. I bring writing, visual direction, and development together to build websites that feel specific to the people behind them. I like the moment when the right words and the right layout make a complicated idea easy to understand.</p>
+      </div>
+    </section>
+
+    <section class="services shell" id="servicos" aria-labelledby="service-title">
+      <div class="services-heading" data-reveal>
+        <h2 id="service-title">Services.</h2>
+        <p>I can take your project from the first line of copy to the final interaction.</p>
+      </div>
+      <div class="service-list" id="service-list"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" id="contato" aria-labelledby="contact-title">
+    <div class="editorial-inner footer-inner">
+      <div class="footer-main">
+        <div class="footer-lead">
+          <h2 id="contact-title" data-reveal>Let’s talk about your next website.</h2>
+          <form class="footer-brief" id="footer-brief" data-reveal>
+            <label for="footer-email">Start a project brief</label>
+            <div class="footer-field">
+              <input id="footer-email" type="email" autocomplete="email" placeholder="Email address" maxlength="254" required>
+              <button type="submit" aria-haspopup="dialog">Continue</button>
+            </div>
+          </form>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation" data-reveal>
+          <a href="#inicio">Home</a>
+          <a href="#projetos">Work</a>
+          <a href="#estudio">About</a>
+          <a href="#servicos">Services</a>
+          <a href="#contato">Contact</a>
+        </nav>
+        <div class="footer-aside" data-reveal>
+          <div class="footer-contact">
+            <p>Project inquiries</p>
+            <a href="https://wa.me/5569981080063" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a id="contact-direct" hidden>Email me</a>
+          </div>
+          <button class="footer-link" type="button" data-open="brief-dialog" aria-haspopup="dialog">Open project brief</button>
+        </div>
+      </div>
+      <div class="footer-meta" data-reveal>
+        <span>Traço Alto Creative Studio</span>
+        <span>Based in Brazil</span>
+        <span>© 2026 Anthony</span>
+        <a href="#inicio">Back to top</a>
+      </div>
+      <div class="footer-wordmark-frame">
+        <a class="hero-wordmark footer-wordmark" href="#inicio" aria-label="Anthony, back to top" data-reveal>
+          <span class="wordmark-mask" aria-hidden="true">
+            <span class="wordmark-letters">
+              <span style="--letter-order: 0">a</span>
+              <span style="--letter-order: 1">n</span>
+              <span style="--letter-order: 2">t</span>
+              <span style="--letter-order: 3">h</span>
+              <span style="--letter-order: 4">o</span>
+              <span style="--letter-order: 5">n</span>
+              <span style="--letter-order: 6">y</span>
+            </span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="modal brief-modal" id="brief-dialog" aria-labelledby="brief-title">
+    <div class="modal-top"><h2 id="brief-title">Project brief</h2><button class="close-button" type="button" data-close>Close</button></div>
+    <form id="brief-form">
+      <p data-reveal>Put your ideas into a brief you can download and share.</p>
+      <label data-reveal>Your name or company<input name="name" required maxlength="100" autocomplete="organization"></label>
+      <label data-reveal>Email address (optional)<input name="email" type="email" maxlength="254" autocomplete="email"></label>
+      <label data-reveal>Project type
+        <select name="service" required><option value="">Choose a service</option><option>Web design</option><option>Brand identity</option><option>Copywriting</option><option>Digital product</option><option>Other</option></select>
+      </label>
+      <label data-reveal>What do you want to create?<textarea name="description" required rows="4" maxlength="1500"></textarea></label>
+      <button class="dark-button" type="submit" data-reveal>Download brief</button>
+      <p id="brief-status" class="form-status" role="status" data-reveal></p>
+    </form>
+  </dialog>
+
+  <template id="project-template">
+    <article class="project">
+      <a class="project-link">
+        <figure class="project-image" data-reveal><img loading="lazy" decoding="async" width="1254" height="1254" alt=""></figure>
+        <div class="project-caption" data-reveal>
+          <div><h3></h3><p class="project-type"></p></div>
+          <div class="project-meta"><span class="project-status"></span><span class="project-open">Visit website</span></div>
+        </div>
+      </a>
+    </article>
+  </template>
+</body>
+</html>
+
