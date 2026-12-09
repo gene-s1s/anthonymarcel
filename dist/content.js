@@ -9,7 +9,7 @@ window.PORTFOLIO = {
       status: 'Website preview',
       image: 'assets/dental.webp',
       alt: 'A blue glass arc paired with a white ceramic curve.',
-      url: 'https://dentalsan-previa.wanderingbuckle16.chatgpt.site/',
+      url: 'https://clinicadentalsan.vercel.app/',
     },
     {
       slug: 'genes1s',
